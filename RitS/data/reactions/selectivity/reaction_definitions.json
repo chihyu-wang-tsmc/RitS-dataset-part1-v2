@@ -1,0 +1,1585 @@
+[
+  {
+    "id": "cpd_mvk",
+    "channels": [
+      {
+        "name": "endo",
+        "selected_id": "cpd_mvk_endo/sample_004",
+        "xyz": "revision/evidence/selectivity/structures/cpd_mvk_endo.xyz",
+        "step": {
+          "id": "cpd_mvk_endo",
+          "reaction_smiles": "[C:1]1([H:11])=[C:2]([H:12])[C:3]([H:13])=[C:4]([H:14])[C:5]1([H:15])[H:16].[C:6](=[C:7]([C:8](=[O:9])[C:10]([H:20])([H:21])[H:22])[H:19])([H:17])[H:18]>>[C@@:1]12([H:11])[C:2]([H:12])=[C:3]([H:13])[C@@:4]([H:14])([C:5]1([H:15])[H:16])[C@@:7]([C:8](=[O:9])[C:10]([H:20])([H:21])[H:22])([H:19])[C:6]2([H:17])[H:18]",
+          "n_atoms": 22,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "case": "cpd_mvk",
+          "pathway": "endo",
+          "formula": "C9H12O",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": 1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "R"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": -0.989227714060913,
+              "carbonyl_to_pi_bridge_centroid_A": 3.2561744276437445,
+              "carbonyl_to_short_bridge_A": 3.7728206475376105
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "endo"
+      },
+      {
+        "name": "exo",
+        "selected_id": "cpd_mvk_exo/sample_003",
+        "xyz": "revision/evidence/selectivity/structures/cpd_mvk_exo.xyz",
+        "step": {
+          "id": "cpd_mvk_exo",
+          "reaction_smiles": "[C:1]1([H:11])=[C:2]([H:12])[C:3]([H:13])=[C:4]([H:14])[C:5]1([H:15])[H:16].[C:6](=[C:7]([C:8](=[O:9])[C:10]([H:20])([H:21])[H:22])[H:19])([H:17])[H:18]>>[C@@:1]12([H:11])[C:2]([H:12])=[C:3]([H:13])[C@@:4]([H:14])([C:5]1([H:15])[H:16])[C@:7]([C:8](=[O:9])[C:10]([H:20])([H:21])[H:22])([H:19])[C:6]2([H:17])[H:18]",
+          "n_atoms": 22,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "case": "cpd_mvk",
+          "pathway": "exo",
+          "formula": "C9H12O",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": -1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "S"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": 1.0234540332270585,
+              "carbonyl_to_pi_bridge_centroid_A": 4.015259965030725,
+              "carbonyl_to_short_bridge_A": 3.169842846006682
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "exo"
+      }
+    ]
+  },
+  {
+    "id": "cpd_methyl_acrylate",
+    "channels": [
+      {
+        "name": "endo",
+        "selected_id": "cpd_methyl_acrylate_endo/sample_006",
+        "xyz": "revision/evidence/selectivity/structures/cpd_methyl_acrylate_endo.xyz",
+        "step": {
+          "id": "cpd_methyl_acrylate_endo",
+          "reaction_smiles": "[C:1]1([H:12])=[C:2]([H:13])[C:3]([H:14])=[C:4]([H:15])[C:5]1([H:16])[H:17].[C:6](=[C:7]([C:8](=[O:9])[O:10][C:11]([H:21])([H:22])[H:23])[H:20])([H:18])[H:19]>>[C@@:1]12([H:12])[C:2]([H:13])=[C:3]([H:14])[C@@:4]([H:15])([C:5]1([H:16])[H:17])[C@@:7]([C:8](=[O:9])[O:10][C:11]([H:21])([H:22])[H:23])([H:20])[C:6]2([H:18])[H:19]",
+          "n_atoms": 23,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "case": "cpd_methyl_acrylate",
+          "pathway": "endo",
+          "formula": "C9H12O2",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": 1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "R"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": -0.9964845045170392,
+              "carbonyl_to_pi_bridge_centroid_A": 3.2364267399210602,
+              "carbonyl_to_short_bridge_A": 3.759628616562028
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "endo"
+      },
+      {
+        "name": "exo",
+        "selected_id": "cpd_methyl_acrylate_exo/sample_000",
+        "xyz": "revision/evidence/selectivity/structures/cpd_methyl_acrylate_exo.xyz",
+        "step": {
+          "id": "cpd_methyl_acrylate_exo",
+          "reaction_smiles": "[C:1]1([H:12])=[C:2]([H:13])[C:3]([H:14])=[C:4]([H:15])[C:5]1([H:16])[H:17].[C:6](=[C:7]([C:8](=[O:9])[O:10][C:11]([H:21])([H:22])[H:23])[H:20])([H:18])[H:19]>>[C@@:1]12([H:12])[C:2]([H:13])=[C:3]([H:14])[C@@:4]([H:15])([C:5]1([H:16])[H:17])[C@:7]([C:8](=[O:9])[O:10][C:11]([H:21])([H:22])[H:23])([H:20])[C:6]2([H:18])[H:19]",
+          "n_atoms": 23,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "case": "cpd_methyl_acrylate",
+          "pathway": "exo",
+          "formula": "C9H12O2",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": -1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "S"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": 1.0380628811527244,
+              "carbonyl_to_pi_bridge_centroid_A": 4.00347310955552,
+              "carbonyl_to_short_bridge_A": 3.140230532414644
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "exo"
+      }
+    ]
+  },
+  {
+    "id": "cpd_methylene_butyrolactone",
+    "channels": [
+      {
+        "name": "endo",
+        "selected_id": "cpd_methylene_butyrolactone_endo/sample_009",
+        "xyz": "revision/evidence/selectivity/structures/cpd_methylene_butyrolactone_endo.xyz",
+        "step": {
+          "id": "cpd_methylene_butyrolactone_endo",
+          "reaction_smiles": "[C:1]1([H:13])=[C:2]([H:14])[C:3]([H:15])=[C:4]([H:16])[C:5]1([H:17])[H:18].[C:6](=[C:7]1[C:8]([H:21])([H:22])[C:9]([H:23])([H:24])[O:10][C:11]1=[O:12])([H:19])[H:20]>>[C@@:1]12([H:13])[C:2]([H:14])=[C:3]([H:15])[C@@:4]([H:16])([C:5]1([H:17])[H:18])[C@:7]1([C:6]2([H:19])[H:20])[C:8]([H:21])([H:22])[C:9]([H:23])([H:24])[O:10][C:11]1=[O:12]",
+          "n_atoms": 24,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "case": "cpd_methylene_butyrolactone",
+          "pathway": "endo",
+          "formula": "C10H12O2",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": 1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "S"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": -1.0200772915619998,
+              "carbonyl_to_pi_bridge_centroid_A": 3.2085094069188544,
+              "carbonyl_to_short_bridge_A": 3.7597768360131045
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "endo"
+      },
+      {
+        "name": "exo",
+        "selected_id": "cpd_methylene_butyrolactone_exo/sample_009",
+        "xyz": "revision/evidence/selectivity/structures/cpd_methylene_butyrolactone_exo.xyz",
+        "step": {
+          "id": "cpd_methylene_butyrolactone_exo",
+          "reaction_smiles": "[C:1]1([H:13])=[C:2]([H:14])[C:3]([H:15])=[C:4]([H:16])[C:5]1([H:17])[H:18].[C:6](=[C:7]1[C:8]([H:21])([H:22])[C:9]([H:23])([H:24])[O:10][C:11]1=[O:12])([H:19])[H:20]>>[C@@:1]12([H:13])[C:2]([H:14])=[C:3]([H:15])[C@@:4]([H:16])([C:5]1([H:17])[H:18])[C@@:7]1([C:6]2([H:19])[H:20])[C:8]([H:21])([H:22])[C:9]([H:23])([H:24])[O:10][C:11]1=[O:12]",
+          "n_atoms": 24,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "case": "cpd_methylene_butyrolactone",
+          "pathway": "exo",
+          "formula": "C10H12O2",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              6,
+              7,
+              2,
+              1
+            ],
+            [
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              4,
+              7,
+              0,
+              1
+            ]
+          ],
+          "stereo_centers": [
+            1,
+            4,
+            7
+          ],
+          "product_mapped_parities": {
+            "1": -1,
+            "4": 1,
+            "7": -1
+          },
+          "product_CIP_by_map": {
+            "1": "R",
+            "4": "R",
+            "7": "R"
+          },
+          "validation": {
+            "atom_count_and_order_conserved": true,
+            "charge_conserved": true,
+            "product_stereo_roundtrip": true,
+            "endo_exo_label_three_independent_embeddings": true,
+            "geometric_label_evidence": {
+              "bridge_carbonyl_signed_plane_product_A2": 1.0686598247353016,
+              "carbonyl_to_pi_bridge_centroid_A": 4.002630996882368,
+              "carbonyl_to_short_bridge_A": 3.1009032465061757
+            }
+          },
+          "reference_geometry_role": "Stereochemical identity control only; no coordinates supplied to RitS or Sella"
+        },
+        "origin": "RitS guess",
+        "recovered": 10,
+        "attempted": 10,
+        "data_channel": "exo"
+      }
+    ]
+  },
+  {
+    "id": "hajos",
+    "channels": [
+      {
+        "name": "Original",
+        "selected_id": "Original_input_03",
+        "xyz": "revision/evidence/selectivity/structures/hajos_Original.xyz",
+        "step": {
+          "id": "original_channel_xtb4",
+          "name": "original_channel_xtb4",
+          "reaction_smiles": "[C:1](=[C:2]([C:3]([C:4]([C:5]1([C:6]([H:19])([H:20])[H:21])[C:7](=[O:9])[C:8]([H:22])([H:23])[C:10]([H:24])([H:25])[C:11]1=[O:12])([H:17])[H:18])([H:15])[H:16])[N:33]1[C@@:29]([C:27](=[O:26])[O:28][H:34])([H:35])[C:30]([H:36])([H:37])[C:31]([H:38])([H:39])[C:32]1([H:40])[H:41])([H:13])[H:14]>>[C:1]1([H:13])([H:14])[C:2](=[N+:33]2[C@@:29]([C:27](=[O:26])[O-:28])([H:35])[C:30]([H:36])([H:37])[C:31]([H:38])([H:39])[C:32]2([H:40])[H:41])[C:3]([H:15])([H:16])[C:4]([H:17])([H:18])[C@:5]2([C:6]([H:19])([H:20])[H:21])[C:7](=[O:9])[C:8]([H:22])([H:23])[C:10]([H:24])([H:25])[C@:11]12[O:12][H:34]",
+          "n_atoms": 41,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "samples": 4,
+          "geometry_origin": "saved xTB optimized TSs; not new RitS guesses",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2.0,
+              1.0
+            ],
+            [
+              1,
+              11,
+              0,
+              1.0
+            ],
+            [
+              2,
+              33,
+              1.0,
+              2.0
+            ],
+            [
+              11,
+              12,
+              2.0,
+              1.0
+            ],
+            [
+              12,
+              34,
+              0,
+              1.0
+            ],
+            [
+              28,
+              34,
+              1.0,
+              0
+            ]
+          ],
+          "catalyst_center_map": 29,
+          "product_center_maps": [
+            5,
+            11
+          ],
+          "aimnet2_rxn_eligible": true,
+          "identity_controls": [
+            {
+              "seed": 20261020,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            },
+            {
+              "seed": 20261021,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            }
+          ]
+        },
+        "origin": "4 GFN2-xTB TS restarts and 6 fresh RitS guesses",
+        "recovered": 8,
+        "attempted": 10,
+        "data_channel": "Original"
+      },
+      {
+        "name": "Opposite",
+        "selected_id": "Opposite_input_10",
+        "xyz": "revision/evidence/selectivity/structures/hajos_Opposite.xyz",
+        "step": {
+          "id": "opposite_enantiomer_rits10",
+          "name": "opposite_enantiomer_rits10",
+          "reaction_smiles": "[C:1](=[C:2]([C:3]([C:4]([C:5]1([C:6]([H:19])([H:20])[H:21])[C:7](=[O:9])[C:8]([H:22])([H:23])[C:10]([H:24])([H:25])[C:11]1=[O:12])([H:17])[H:18])([H:15])[H:16])[N:33]1[C@@:29]([C:27](=[O:26])[O:28][H:34])([H:35])[C:30]([H:36])([H:37])[C:31]([H:38])([H:39])[C:32]1([H:40])[H:41])([H:13])[H:14]>>[C:1]1([H:13])([H:14])[C:2](=[N+:33]2[C@@:29]([C:27](=[O:26])[O-:28])([H:35])[C:30]([H:36])([H:37])[C:31]([H:38])([H:39])[C:32]2([H:40])[H:41])[C:3]([H:15])([H:16])[C:4]([H:17])([H:18])[C@@:5]2([C:6]([H:19])([H:20])[H:21])[C:7](=[O:9])[C:8]([H:22])([H:23])[C:10]([H:24])([H:25])[C@@:11]12[O:12][H:34]",
+          "n_atoms": 41,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "samples": 10,
+          "geometry_origin": "original rits.ckpt guesses",
+          "bond_changes": [
+            [
+              1,
+              2,
+              2.0,
+              1.0
+            ],
+            [
+              1,
+              11,
+              0,
+              1.0
+            ],
+            [
+              2,
+              33,
+              1.0,
+              2.0
+            ],
+            [
+              11,
+              12,
+              2.0,
+              1.0
+            ],
+            [
+              12,
+              34,
+              0,
+              1.0
+            ],
+            [
+              28,
+              34,
+              1.0,
+              0
+            ]
+          ],
+          "catalyst_center_map": 29,
+          "product_center_maps": [
+            5,
+            11
+          ],
+          "aimnet2_rxn_eligible": true,
+          "identity_controls": [
+            {
+              "seed": 20261020,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            },
+            {
+              "seed": 20261021,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            }
+          ]
+        },
+        "origin": "10 fresh RitS guesses",
+        "recovered": 8,
+        "attempted": 10,
+        "data_channel": "Opposite"
+      }
+    ]
+  },
+  {
+    "id": "macmillan",
+    "channels": [
+      {
+        "name": "anti-SS",
+        "selected_id": "anti_SS_guess_07",
+        "xyz": "revision/evidence/selectivity/structures/macmillan_anti_SS.xyz",
+        "step": {
+          "id": "anti_SS",
+          "name": "anti_SS",
+          "n_atoms": 37,
+          "samples": 10,
+          "charge": 0,
+          "multiplicity": 1,
+          "reaction_smiles": "[C:12]([C:13]([C:14]([H:34])([H:35])[H:36])([C:15](=[O:16])[H:37])[H:33])([H:30])([H:31])[H:32].[C:1](/[C:2](=[C:3](/[N:4]1[C:5]([H:22])([H:23])[C:6]([H:24])([H:25])[C:7]([H:26])([H:27])[C@:8]1([C:9](=[O:10])[O:11][H:29])[H:28])[H:21])[H:20])([H:17])([H:18])[H:19]>>[C:1]([C@:2]([C:3](=[N+:4]1[C:5]([H:22])([H:23])[C:6]([H:24])([H:25])[C:7]([H:26])([H:27])[C@:8]1([C:9](=[O:10])[O-:11])[H:28])[H:21])([C@:15]([C:13]([C:12]([H:30])([H:31])[H:32])([C:14]([H:34])([H:35])[H:36])[H:33])([O:16][H:29])[H:37])[H:20])([H:17])([H:18])[H:19]",
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "bond_changes": [
+            [
+              2,
+              3,
+              2.0,
+              1.0
+            ],
+            [
+              2,
+              15,
+              0,
+              1.0
+            ],
+            [
+              3,
+              4,
+              1.0,
+              2.0
+            ],
+            [
+              11,
+              29,
+              1.0,
+              0
+            ],
+            [
+              15,
+              16,
+              2.0,
+              1.0
+            ],
+            [
+              16,
+              29,
+              0,
+              1.0
+            ]
+          ],
+          "catalyst_center_map": 8,
+          "product_center_maps": [
+            2,
+            15
+          ],
+          "aimnet2_rxn_eligible": true,
+          "released_product_smiles": "CC(C)[C@H](O)[C@H](C)C=O",
+          "released_product_configuration": "(2S,3S)",
+          "experimental_assignment": "major anti enantiomer",
+          "identity_controls": [
+            {
+              "seed": 20261020,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            },
+            {
+              "seed": 20261021,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            }
+          ]
+        },
+        "origin": "RitS guess",
+        "recovered": 9,
+        "attempted": 10,
+        "data_channel": "anti_SS"
+      },
+      {
+        "name": "anti-RR",
+        "selected_id": "anti_RR_guess_04",
+        "xyz": "revision/evidence/selectivity/structures/macmillan_anti_RR.xyz",
+        "step": {
+          "id": "anti_RR",
+          "name": "anti_RR",
+          "n_atoms": 37,
+          "samples": 10,
+          "charge": 0,
+          "multiplicity": 1,
+          "reaction_smiles": "[C:12]([C:13]([C:14]([H:34])([H:35])[H:36])([C:15](=[O:16])[H:37])[H:33])([H:30])([H:31])[H:32].[C:1](/[C:2](=[C:3](/[N:4]1[C:5]([H:22])([H:23])[C:6]([H:24])([H:25])[C:7]([H:26])([H:27])[C@:8]1([C:9](=[O:10])[O:11][H:29])[H:28])[H:21])[H:20])([H:17])([H:18])[H:19]>>[C:1]([C@@:2]([C:3](=[N+:4]1[C:5]([H:22])([H:23])[C:6]([H:24])([H:25])[C:7]([H:26])([H:27])[C@:8]1([C:9](=[O:10])[O-:11])[H:28])[H:21])([C@@:15]([C:13]([C:12]([H:30])([H:31])[H:32])([C:14]([H:34])([H:35])[H:36])[H:33])([O:16][H:29])[H:37])[H:20])([H:17])([H:18])[H:19]",
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "bond_changes": [
+            [
+              2,
+              3,
+              2.0,
+              1.0
+            ],
+            [
+              2,
+              15,
+              0,
+              1.0
+            ],
+            [
+              3,
+              4,
+              1.0,
+              2.0
+            ],
+            [
+              11,
+              29,
+              1.0,
+              0
+            ],
+            [
+              15,
+              16,
+              2.0,
+              1.0
+            ],
+            [
+              16,
+              29,
+              0,
+              1.0
+            ]
+          ],
+          "catalyst_center_map": 8,
+          "product_center_maps": [
+            2,
+            15
+          ],
+          "aimnet2_rxn_eligible": true,
+          "released_product_smiles": "CC(C)[C@@H](O)[C@@H](C)C=O",
+          "released_product_configuration": "(2R,3R)",
+          "experimental_assignment": "minor anti enantiomer",
+          "identity_controls": [
+            {
+              "seed": 20261020,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            },
+            {
+              "seed": 20261021,
+              "correct_target_passed": true,
+              "opposite_target_rejected": true
+            }
+          ]
+        },
+        "origin": "RitS guess",
+        "recovered": 8,
+        "attempted": 10,
+        "data_channel": "anti_RR"
+      }
+    ]
+  },
+  {
+    "id": "benzofuranyne",
+    "channels": [
+      {
+        "name": "C4",
+        "selected_id": "C4_guess_08",
+        "xyz": "revision/evidence/selectivity/structures/benzofuranyne_C4.xyz",
+        "step": {
+          "id": "benzofuranyne_terminal_N_to_C4",
+          "case": "benzofuranyne",
+          "pathway": "terminal_N_to_C4",
+          "reaction_smiles": "[C:1]1#[C:2][C:3]([H:20])=[C:4]([H:21])[C:5]2=[C:6]1[C:7]([H:22])=[C:8]([H:23])[O:9]2.[N-:10]=[N+:11]=[N:12][C:13]([C:14]1=[C:15]([H:26])[C:16]([H:27])=[C:17]([H:28])[C:18]([H:29])=[C:19]1[H:30])([H:24])[H:25]>>[c:1]12[c:2]([c:3]([H:20])[c:4]([H:21])[c:5]3[c:6]1[c:7]([H:22])[c:8]([H:23])[o:9]3)[n:12]([C:13]([c:14]1[c:15]([H:26])[c:16]([H:27])[c:17]([H:28])[c:18]([H:29])[c:19]1[H:30])([H:24])[H:25])[n:11][n:10]2",
+          "n_atoms": 30,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "formula": "C15H11N3O",
+          "bond_changes": [
+            [
+              1,
+              2,
+              3,
+              2
+            ],
+            [
+              11,
+              12,
+              2,
+              1
+            ],
+            [
+              10,
+              1,
+              0,
+              1
+            ],
+            [
+              12,
+              2,
+              0,
+              1
+            ]
+          ],
+          "atom_roles": {
+            "alkyne_C_maps": [
+              1,
+              2
+            ],
+            "alkyne_ring_locants": [
+              4,
+              5
+            ],
+            "terminal_azide_N": 10,
+            "central_azide_N": 11,
+            "benzyl_bound_azide_N": 12
+          },
+          "validation": {
+            "atom_identity_and_formula_conserved": true,
+            "charge_conserved": true,
+            "two_new_CN_bonds_only": true,
+            "product_geometry_controls": [
+              {
+                "seed": 20261019,
+                "robust_graph_match": true
+              },
+              {
+                "seed": 20261020,
+                "robust_graph_match": true
+              }
+            ]
+          },
+          "experimental_major_assignment": "Not assigned to a map-specific orientation until the published product drawing is checked.",
+          "reference_geometry_role": "Identity controls only; no coordinates supplied to RitS or optimizer"
+        },
+        "origin": "RitS guess",
+        "recovered": 3,
+        "attempted": 10,
+        "data_channel": "C4"
+      },
+      {
+        "name": "C5",
+        "selected_id": "C5_guess_02",
+        "xyz": "revision/evidence/selectivity/structures/benzofuranyne_C5.xyz",
+        "step": {
+          "id": "benzofuranyne_terminal_N_to_C5",
+          "case": "benzofuranyne",
+          "pathway": "terminal_N_to_C5",
+          "reaction_smiles": "[C:1]1#[C:2][C:3]([H:20])=[C:4]([H:21])[C:5]2=[C:6]1[C:7]([H:22])=[C:8]([H:23])[O:9]2.[N-:10]=[N+:11]=[N:12][C:13]([C:14]1=[C:15]([H:26])[C:16]([H:27])=[C:17]([H:28])[C:18]([H:29])=[C:19]1[H:30])([H:24])[H:25]>>[c:1]12[c:2]([c:3]([H:20])[c:4]([H:21])[c:5]3[c:6]1[c:7]([H:22])[c:8]([H:23])[o:9]3)[n:10][n:11][n:12]2[C:13]([c:14]1[c:15]([H:26])[c:16]([H:27])[c:17]([H:28])[c:18]([H:29])[c:19]1[H:30])([H:24])[H:25]",
+          "n_atoms": 30,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "formula": "C15H11N3O",
+          "bond_changes": [
+            [
+              1,
+              2,
+              3,
+              2
+            ],
+            [
+              11,
+              12,
+              2,
+              1
+            ],
+            [
+              10,
+              2,
+              0,
+              1
+            ],
+            [
+              12,
+              1,
+              0,
+              1
+            ]
+          ],
+          "atom_roles": {
+            "alkyne_C_maps": [
+              1,
+              2
+            ],
+            "alkyne_ring_locants": [
+              4,
+              5
+            ],
+            "terminal_azide_N": 10,
+            "central_azide_N": 11,
+            "benzyl_bound_azide_N": 12
+          },
+          "validation": {
+            "atom_identity_and_formula_conserved": true,
+            "charge_conserved": true,
+            "two_new_CN_bonds_only": true,
+            "product_geometry_controls": [
+              {
+                "seed": 20261019,
+                "robust_graph_match": true
+              },
+              {
+                "seed": 20261020,
+                "robust_graph_match": true
+              }
+            ]
+          },
+          "experimental_major_assignment": "Not assigned to a map-specific orientation until the published product drawing is checked.",
+          "reference_geometry_role": "Identity controls only; no coordinates supplied to RitS or optimizer"
+        },
+        "origin": "RitS guess",
+        "recovered": 3,
+        "attempted": 10,
+        "data_channel": "C5"
+      }
+    ]
+  },
+  {
+    "id": "oxacyclohexyne",
+    "channels": [
+      {
+        "name": "C3",
+        "selected_id": "C3_guess_06",
+        "xyz": "revision/evidence/selectivity/structures/oxacyclohexyne_C3.xyz",
+        "step": {
+          "id": "oxacyclohexyne_terminal_N_to_C3",
+          "case": "oxacyclohexyne",
+          "pathway": "terminal_N_to_C3",
+          "reaction_smiles": "[N-:7]=[N+:8]=[N:9][C:10]([C:11]1=[C:12]([H:25])[C:13]([H:26])=[C:14]([H:27])[C:15]([H:28])=[C:16]1[H:29])([H:23])[H:24].[O:1]1[C:2]([H:17])([H:18])[C:3]#[C:4][C:5]([H:19])([H:20])[C:6]1([H:21])[H:22]>>[O:1]1[C:2]([H:17])([H:18])[c:3]2[c:4]([n:9]([C:10]([c:11]3[c:12]([H:25])[c:13]([H:26])[c:14]([H:27])[c:15]([H:28])[c:16]3[H:29])([H:23])[H:24])[n:8][n:7]2)[C:5]([H:19])([H:20])[C:6]1([H:21])[H:22]",
+          "n_atoms": 29,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "formula": "C12H13N3O",
+          "bond_changes": [
+            [
+              3,
+              4,
+              3,
+              2
+            ],
+            [
+              8,
+              9,
+              2,
+              1
+            ],
+            [
+              7,
+              3,
+              0,
+              1
+            ],
+            [
+              9,
+              4,
+              0,
+              1
+            ]
+          ],
+          "atom_roles": {
+            "alkyne_C_maps": [
+              3,
+              4
+            ],
+            "alkyne_ring_locants": [
+              3,
+              4
+            ],
+            "terminal_azide_N": 7,
+            "central_azide_N": 8,
+            "benzyl_bound_azide_N": 9
+          },
+          "validation": {
+            "atom_identity_and_formula_conserved": true,
+            "charge_conserved": true,
+            "two_new_CN_bonds_only": true,
+            "product_geometry_controls": [
+              {
+                "seed": 20261019,
+                "robust_graph_match": true
+              },
+              {
+                "seed": 20261020,
+                "robust_graph_match": true
+              }
+            ]
+          },
+          "experimental_major_assignment": "Not assigned to a map-specific orientation until the published product drawing is checked.",
+          "reference_geometry_role": "Identity controls only; no coordinates supplied to RitS or optimizer"
+        },
+        "origin": "RitS guess",
+        "recovered": 6,
+        "attempted": 10,
+        "data_channel": "C3"
+      },
+      {
+        "name": "C4",
+        "selected_id": "C4_guess_01",
+        "xyz": "revision/evidence/selectivity/structures/oxacyclohexyne_C4.xyz",
+        "step": {
+          "id": "oxacyclohexyne_terminal_N_to_C4",
+          "case": "oxacyclohexyne",
+          "pathway": "terminal_N_to_C4",
+          "reaction_smiles": "[N-:7]=[N+:8]=[N:9][C:10]([C:11]1=[C:12]([H:25])[C:13]([H:26])=[C:14]([H:27])[C:15]([H:28])=[C:16]1[H:29])([H:23])[H:24].[O:1]1[C:2]([H:17])([H:18])[C:3]#[C:4][C:5]([H:19])([H:20])[C:6]1([H:21])[H:22]>>[O:1]1[C:2]([H:17])([H:18])[c:3]2[c:4]([n:7][n:8][n:9]2[C:10]([c:11]2[c:12]([H:25])[c:13]([H:26])[c:14]([H:27])[c:15]([H:28])[c:16]2[H:29])([H:23])[H:24])[C:5]([H:19])([H:20])[C:6]1([H:21])[H:22]",
+          "n_atoms": 29,
+          "charge": 0,
+          "multiplicity": 1,
+          "atom_maps_in_xyz_order": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "formula": "C12H13N3O",
+          "bond_changes": [
+            [
+              3,
+              4,
+              3,
+              2
+            ],
+            [
+              8,
+              9,
+              2,
+              1
+            ],
+            [
+              7,
+              4,
+              0,
+              1
+            ],
+            [
+              9,
+              3,
+              0,
+              1
+            ]
+          ],
+          "atom_roles": {
+            "alkyne_C_maps": [
+              3,
+              4
+            ],
+            "alkyne_ring_locants": [
+              3,
+              4
+            ],
+            "terminal_azide_N": 7,
+            "central_azide_N": 8,
+            "benzyl_bound_azide_N": 9
+          },
+          "validation": {
+            "atom_identity_and_formula_conserved": true,
+            "charge_conserved": true,
+            "two_new_CN_bonds_only": true,
+            "product_geometry_controls": [
+              {
+                "seed": 20261019,
+                "robust_graph_match": true
+              },
+              {
+                "seed": 20261020,
+                "robust_graph_match": true
+              }
+            ]
+          },
+          "experimental_major_assignment": "Not assigned to a map-specific orientation until the published product drawing is checked.",
+          "reference_geometry_role": "Identity controls only; no coordinates supplied to RitS or optimizer"
+        },
+        "origin": "RitS guess",
+        "recovered": 4,
+        "attempted": 10,
+        "data_channel": "C4"
+      }
+    ]
+  }
+]

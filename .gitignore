@@ -1,0 +1,3 @@
+# 還原後的 22 GB 檔案不要提交
+RitS/data/rgd1_chembl_extended.h5*
+__pycache__/

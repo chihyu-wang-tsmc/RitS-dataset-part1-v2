@@ -1,0 +1,49 @@
+RitS GFN2-xTB dataset
+
+File: rgd1_chembl_extended.h5
+Size: 22,122,812,373 bytes
+SHA256: 978b00978de01fded80af5e645d187edbde6f65add050db8fed342bf68c825a8
+Records: 1,687,236
+
+The file is the unchanged released dataset. The restored copy was validated
+against the previously recorded file size and SHA256. Each record contains
+reactant, transition-state and product coordinates for the complete reacting
+system, including all fragments. Coordinates are in angstrom.
+
+HDF5 layout
+-----------
+Records are grouped by total atom count. In each group, N is the number of
+records and A is the number of atoms:
+  _id       (N,)       source identifier; fixed-length byte strings
+  numbers   (N,A)      atomic numbers, including explicit hydrogen
+  charge    (N,)       net system charge in elementary-charge units
+  r_coord   (N,A,3)    reactant coordinates
+  ts_coord  (N,A,3)    transition-state coordinates
+  p_coord   (N,A,3)    product coordinates
+  bmat_r    (N,A,A)    reactant bond-order matrix
+  bmat_p    (N,A,A)    product bond-order matrix
+
+Atom order is shared by coordinates, atomic numbers and bond matrices within
+each record. Bond matrices are source chemical bond orders. Model-specific
+kekulization and stereochemical pseudo-edges are generated during preprocessing;
+the matrices should not be treated as already-preprocessed model bond classes.
+
+Provenance and scope
+--------------------
+121,085 records derive from the retained RGD-1 starting set, 302,952 from the
+initial ChEMBL3D enumeration, and 1,263,199 from model-guided augmentation.
+This starting subset is not the complete published RGD-1 collection.
+Total atom counts span 4-51; heavy-atom counts span 3-35. The median counts are 27
+and 18, respectively. Net charges span -4 to +2. The elements present are H, B,
+C, N, O, F, Si, P, S, Cl, Br and I.
+
+Source references:
+Zhao et al., Comprehensive exploration of graphically defined reaction spaces,
+Scientific Data 10, 145 (2023). DOI: 10.1038/s41597-023-02043-z.
+Nikitin et al., Scalable Low-Energy Molecular Conformer Generation with Quantum
+Mechanical Accuracy, ChemRxiv, version 3. DOI: 10.26434/chemrxiv-2025-k4h7v/v3.
+
+This HDF5 file contains no train/validation/test split field. The RitS repository
+provides data_processing/prepare_rgd1_chembl_extended.py for preprocessing.
+The TSDiff/Grambow benchmark underlying the fine-tuned and benchmark-only
+checkpoints is a separate dataset; it is not this HDF5 file and is not Transition1x.

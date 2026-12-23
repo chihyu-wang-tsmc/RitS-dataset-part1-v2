@@ -1,0 +1,260 @@
+{
+  "created_utc": "2026-10-30T02:40:06.876157+00:00",
+  "title": "Right into the Saddle: Stereochemistry-Aware Generation of Molecular Transition States",
+  "preparation_scope": "Local shareable materials; not uploaded or published by this workflow.",
+  "code_repository": "https://github.com/isayevlab/RitS",
+  "code_commit": {
+    "commit": "52bd510d687de957fea79e72b7506363ce858e2a",
+    "files": [
+      "README.md",
+      "docs/released_checkpoints.md"
+    ],
+    "unrelated_tracked_changes_preserved": true,
+    "pushed": false
+  },
+  "checkpoint_validation": {
+    "head": "95adca1431f3d0f593242f404017ac48aed4c854",
+    "code_source": "Clean git archive of HEAD; PYTHONPATH points exclusively to archived src. No uncommitted changes used.",
+    "device": "CPU",
+    "steps": 25,
+    "samples_per_model": 1,
+    "packages": {
+      "torch": "2.12.0+cu130",
+      "torch-geometric": "2.8.1",
+      "torch-scatter": "2.1.2+pt212cu130",
+      "rdkit": "2026.9.1",
+      "lightning": "2.6.6",
+      "omegaconf": "2.3.1",
+      "einops": "0.8.2"
+    },
+    "benchmark_preprocessing": {
+      "test_bond_classes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "finetuned_test_bond_classes": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "notes": [
+      "No training or chemistry optimization was run.",
+      "Smoke checks validate checkpoint loading, sampling and finite output, not saddle-point validity."
+    ]
+  },
+  "reaction_runner_validation": {
+    "reaction": "amide",
+    "samples": 1,
+    "atoms": 15,
+    "device": "cpu",
+    "steps": 25,
+    "checkpoint": "data_release/rits.ckpt",
+    "code_source": "clean committed-code export",
+    "finite_coordinates": true,
+    "xyz_sha256": "a1a0fdd67e630913cb9997dd370480c6a3cb3c7aa0b03a4a7afb1dcd2cd060e4"
+  },
+  "file_count": 37,
+  "total_bytes": 23184057469,
+  "archives": {
+    "selectivity/uma_results.tar.gz": {
+      "regular_files": 1097,
+      "safe_relative_members": true
+    }
+  },
+  "files": [
+    {
+      "path": "DATASET.txt",
+      "bytes": 2462,
+      "sha256": "fcd87617d661f20bec5fdee6a1d9d172621d4eacb4741f434c528897d7a8b79e"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 3088,
+      "sha256": "efa262c023fd99d6d7b463818a2b3b962f0be22ea8c661d446d193133fc7f89b"
+    },
+    {
+      "path": "RUN_CHECKPOINTS.md",
+      "bytes": 3820,
+      "sha256": "1c0108ddf1f746fa22e35e27e4b0a34454de75927b2cb98fea7a392bfffcaa2a"
+    },
+    {
+      "path": "reactions/README.txt",
+      "bytes": 1803,
+      "sha256": "e15f4fd16ebe88dfbb70aa81e84327142bf514fd5a5eb0892f31086bc0984f4b"
+    },
+    {
+      "path": "reactions/SHA256SUMS",
+      "bytes": 2760,
+      "sha256": "cc11a744d2c8e8379a847abce8b37cde472f0e2490ba58566d2fd879bf6875f4"
+    },
+    {
+      "path": "reactions/amide/original_cmd.sh",
+      "bytes": 456,
+      "sha256": "9ddc342495caf78bb1e30835a614010d06e89d03d8ffa95d8fb9b57814f38b20"
+    },
+    {
+      "path": "reactions/amide/original_generated.xyz",
+      "bytes": 4622,
+      "sha256": "8b2cbb00318a825c970a033580ba63f8a1304a30cd9e518b20c7e158083e2cbf"
+    },
+    {
+      "path": "reactions/carbamate/original_cmd.sh",
+      "bytes": 490,
+      "sha256": "fb8e19ec70478b6e108010ae8d3ac8f632ab5de84b4244e0415bebd7dfca37af"
+    },
+    {
+      "path": "reactions/carbamate/original_generated.xyz",
+      "bytes": 5225,
+      "sha256": "3d9314367955931f4ee488c15a8d504e6bb07b285d62ece2178330e10b9992ba"
+    },
+    {
+      "path": "reactions/click/original_cmd.sh",
+      "bytes": 641,
+      "sha256": "d8e8fc656c5026809de03b1ed35caad3f28f53eba3efc92e45abccacc07a2152"
+    },
+    {
+      "path": "reactions/click/original_generated.xyz",
+      "bytes": 8283,
+      "sha256": "5f68648d3e5c666a57c75d1a2d62fb76bffe233a7a7411f9676b3fb5a1dc5e17"
+    },
+    {
+      "path": "reactions/diels_alder/original_cmd.sh",
+      "bytes": 788,
+      "sha256": "d9e42546c697f6069a69d24f62f1719c98ff1adadc355da6950d4dda764a2f55"
+    },
+    {
+      "path": "reactions/diels_alder/original_generated.xyz",
+      "bytes": 11025,
+      "sha256": "d97152e1c84b2a06983ee59baea877fb3ec162ae02e05def76dec53dfe76d14c"
+    },
+    {
+      "path": "reactions/epoxidation/original_cmd.sh",
+      "bytes": 648,
+      "sha256": "86c9ecaf0ad63ac515d67e24d61c55f3fcb05c932ea2c3cd5553f43f4a43f60d"
+    },
+    {
+      "path": "reactions/epoxidation/original_generated.xyz",
+      "bytes": 8579,
+      "sha256": "5e4f52c8fda7a05db372f9421a38749a43ae1fe021407a72e0ed94af967df5d5"
+    },
+    {
+      "path": "reactions/esterification/original_cmd.sh",
+      "bytes": 612,
+      "sha256": "5f27859ac2c372d0f435b2b79a58b5f5f5e4390596c7d3db1d45a12e277fe197"
+    },
+    {
+      "path": "reactions/esterification/original_generated.xyz",
+      "bytes": 7666,
+      "sha256": "82df0653714441d69124aef5099f46ef41524f2345c07ee815c9553741812046"
+    },
+    {
+      "path": "reactions/examples.json",
+      "bytes": 20354,
+      "sha256": "73d4f48c07e5f23e519f0798050422c8f624a8c0ef4d25c6cf0c919b36e35e42"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/sampled_step11.xyz",
+      "bytes": 13465,
+      "sha256": "18bbedc4cae199f9be7a141a59b2df0237be0e27a1b47f18aab41bfa662aa56e"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/sampled_step12.xyz",
+      "bytes": 13455,
+      "sha256": "2461c0e2ebda953167ca2987200f96b083538717c231b93ea72a1161e7f67514"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/sampled_step2.xyz",
+      "bytes": 12552,
+      "sha256": "f816b6cbdc9fb3a60d4d1d980a88d85daca6a4ad7970283663693eb24f0a1709"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/sampled_step31.xyz",
+      "bytes": 13465,
+      "sha256": "ad610af557a7040bfa349b344b8b5d908a1773673e819e4478d0feaa0d5d1787"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/sampled_step32.xyz",
+      "bytes": 13470,
+      "sha256": "90bc22aa0b76736a00a81bfef12e540c0c792f197f32bf2d6737869a1eec0d73"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/step11_complex_1.xyz",
+      "bytes": 134598,
+      "sha256": "d69e865f01288d8aeec7ccd9a0bdc76ef30277d2178dc080b7e44620985692b2"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/step12_complex_2.xyz",
+      "bytes": 134588,
+      "sha256": "d39376c885c2b5ff36eb63ee38f2624b4f6d2fbd852fd090f7469f28972dd01e"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/step2_central_cc.xyz",
+      "bytes": 125442,
+      "sha256": "e4a51ff068872ce60c734c4e90d278fff703a0b155bbc4c6ad6d5a7a5a8ee5a8"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/step31_release_1.xyz",
+      "bytes": 134591,
+      "sha256": "fe4765a6d5343d57427d39abf269e947f7f008471056a3f480cff9681f210e6c"
+    },
+    {
+      "path": "reactions/hajos_cycle/geometries/step32_release_2.xyz",
+      "bytes": 134556,
+      "sha256": "1c56c1a991a2512c33ef25f4b9085b7116ae0ef646678b3e0bbe9403b7ba3f8b"
+    },
+    {
+      "path": "reactions/hajos_cycle/original_cmd.sh",
+      "bytes": 5522,
+      "sha256": "96155048d12dc4203683afb3b7b183b7624b4adfd3750a37977d6c30e8bcda8c"
+    },
+    {
+      "path": "reactions/run_example.py",
+      "bytes": 1485,
+      "sha256": "ea3dd24264429c8da6bc91aede62f1d827bf7437c0a2fd92e7d55ed842263401"
+    },
+    {
+      "path": "reactions/selectivity/reaction_definitions.json",
+      "bytes": 41428,
+      "sha256": "db20050ab8bc989d3ddb946fdc9e86c53bc2ca4f99640fb350e6cc16c3258fdc"
+    },
+    {
+      "path": "reactions/source_manifest.json",
+      "bytes": 2848,
+      "sha256": "67bc829ff8c451d64b1c866501ed4a8e7a3dd177b41363e1a196299a47fc0184"
+    },
+    {
+      "path": "rgd1_chembl_extended.h5",
+      "bytes": 22122812373,
+      "sha256": "978b00978de01fded80af5e645d187edbde6f65add050db8fed342bf68c825a8"
+    },
+    {
+      "path": "rits.ckpt",
+      "bytes": 364042277,
+      "sha256": "2c6fdacc13a304cb8bb4030881ff4198de647d8f8f7fdaa878414e2514be0668"
+    },
+    {
+      "path": "rits_finetuned.ckpt",
+      "bytes": 363998770,
+      "sha256": "fe6fec9d9d39e52b7046b8418dccc3fcd839ee904f1a8071102ec608374c911e"
+    },
+    {
+      "path": "rits_tsdiff.ckpt",
+      "bytes": 291267275,
+      "sha256": "1232e6017aa18be857aaf0c59c2089d42431d6e77f24819be3d7e52fc2d213a0"
+    },
+    {
+      "path": "selectivity/uma_results.tar.gz",
+      "bytes": 41071987,
+      "sha256": "fdffc7b4fe28f87dec54212e769216ddff0abc732c02690c874cce89f3dd4bf7"
+    }
+  ]
+}
